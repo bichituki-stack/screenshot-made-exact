@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Frontend architecture
+- Keep route files thin and use shared page components with separate commercial content and navigation configuration, so the presentation can be ported to the existing application.
+- Keep simulated attendance transitions in a pure module and never request real location or submit demo data to a service, so demonstrations remain isolated from production operations.
+- Centralize GSAP and ScrollTrigger in a cleanup-safe motion hook with reduced-motion and mobile alternatives, so animations remain portable and accessible.
+- Keep normative transition data and pending plan configuration in shared data structures, so commercial and regulatory updates do not require rewriting presentation components.
