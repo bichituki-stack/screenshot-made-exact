@@ -10,33 +10,271 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AgendaRouteImport } from './routes/agenda'
+import { Route as ChecadorRouteImport } from './routes/checador'
+import { Route as ConstructorasRouteImport } from './routes/constructoras'
+import { Route as ContactoRouteImport } from './routes/contacto'
+import { Route as DemostracionesRouteImport } from './routes/demostraciones'
+import { Route as FichasDeProductoRouteImport } from './routes/fichas-de-producto'
+import { Route as FidelizacionRouteImport } from './routes/fidelizacion'
+import { Route as MenuDigitalRouteImport } from './routes/menu-digital'
+import { Route as MicrositiosRouteImport } from './routes/micrositios'
+import { Route as NosotrosRouteImport } from './routes/nosotros'
+import { Route as OficinasYComerciosRouteImport } from './routes/oficinas-y-comercios'
+import { Route as PlanesRouteImport } from './routes/planes'
+import { Route as PreguntasFrecuentesRouteImport } from './routes/preguntas-frecuentes'
+import { Route as ReformaLaboralRouteImport } from './routes/reforma-laboral'
+import { Route as ResenasNfcQrRouteImport } from './routes/resenas-nfc-qr'
+import { Route as RestaurantesRouteImport } from './routes/restaurantes'
+import { Route as SmartLinksRouteImport } from './routes/smart-links'
+import { Route as SolucionesRouteImport } from './routes/soluciones'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AgendaRoute = AgendaRouteImport.update({
+  id: '/agenda',
+  path: '/agenda',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ChecadorRoute = ChecadorRouteImport.update({
+  id: '/checador',
+  path: '/checador',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ConstructorasRoute = ConstructorasRouteImport.update({
+  id: '/constructoras',
+  path: '/constructoras',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactoRoute = ContactoRouteImport.update({
+  id: '/contacto',
+  path: '/contacto',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DemostracionesRoute = DemostracionesRouteImport.update({
+  id: '/demostraciones',
+  path: '/demostraciones',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FichasDeProductoRoute = FichasDeProductoRouteImport.update({
+  id: '/fichas-de-producto',
+  path: '/fichas-de-producto',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FidelizacionRoute = FidelizacionRouteImport.update({
+  id: '/fidelizacion',
+  path: '/fidelizacion',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MenuDigitalRoute = MenuDigitalRouteImport.update({
+  id: '/menu-digital',
+  path: '/menu-digital',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MicrositiosRoute = MicrositiosRouteImport.update({
+  id: '/micrositios',
+  path: '/micrositios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NosotrosRoute = NosotrosRouteImport.update({
+  id: '/nosotros',
+  path: '/nosotros',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OficinasYComerciosRoute = OficinasYComerciosRouteImport.update({
+  id: '/oficinas-y-comercios',
+  path: '/oficinas-y-comercios',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanesRoute = PlanesRouteImport.update({
+  id: '/planes',
+  path: '/planes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PreguntasFrecuentesRoute = PreguntasFrecuentesRouteImport.update({
+  id: '/preguntas-frecuentes',
+  path: '/preguntas-frecuentes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReformaLaboralRoute = ReformaLaboralRouteImport.update({
+  id: '/reforma-laboral',
+  path: '/reforma-laboral',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResenasNfcQrRoute = ResenasNfcQrRouteImport.update({
+  id: '/resenas-nfc-qr',
+  path: '/resenas-nfc-qr',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RestaurantesRoute = RestaurantesRouteImport.update({
+  id: '/restaurantes',
+  path: '/restaurantes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SmartLinksRoute = SmartLinksRouteImport.update({
+  id: '/smart-links',
+  path: '/smart-links',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SolucionesRoute = SolucionesRouteImport.update({
+  id: '/soluciones',
+  path: '/soluciones',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/agenda': typeof AgendaRoute
+  '/checador': typeof ChecadorRoute
+  '/constructoras': typeof ConstructorasRoute
+  '/contacto': typeof ContactoRoute
+  '/demostraciones': typeof DemostracionesRoute
+  '/fichas-de-producto': typeof FichasDeProductoRoute
+  '/fidelizacion': typeof FidelizacionRoute
+  '/menu-digital': typeof MenuDigitalRoute
+  '/micrositios': typeof MicrositiosRoute
+  '/nosotros': typeof NosotrosRoute
+  '/oficinas-y-comercios': typeof OficinasYComerciosRoute
+  '/planes': typeof PlanesRoute
+  '/preguntas-frecuentes': typeof PreguntasFrecuentesRoute
+  '/reforma-laboral': typeof ReformaLaboralRoute
+  '/resenas-nfc-qr': typeof ResenasNfcQrRoute
+  '/restaurantes': typeof RestaurantesRoute
+  '/smart-links': typeof SmartLinksRoute
+  '/soluciones': typeof SolucionesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/agenda': typeof AgendaRoute
+  '/checador': typeof ChecadorRoute
+  '/constructoras': typeof ConstructorasRoute
+  '/contacto': typeof ContactoRoute
+  '/demostraciones': typeof DemostracionesRoute
+  '/fichas-de-producto': typeof FichasDeProductoRoute
+  '/fidelizacion': typeof FidelizacionRoute
+  '/menu-digital': typeof MenuDigitalRoute
+  '/micrositios': typeof MicrositiosRoute
+  '/nosotros': typeof NosotrosRoute
+  '/oficinas-y-comercios': typeof OficinasYComerciosRoute
+  '/planes': typeof PlanesRoute
+  '/preguntas-frecuentes': typeof PreguntasFrecuentesRoute
+  '/reforma-laboral': typeof ReformaLaboralRoute
+  '/resenas-nfc-qr': typeof ResenasNfcQrRoute
+  '/restaurantes': typeof RestaurantesRoute
+  '/smart-links': typeof SmartLinksRoute
+  '/soluciones': typeof SolucionesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/agenda': typeof AgendaRoute
+  '/checador': typeof ChecadorRoute
+  '/constructoras': typeof ConstructorasRoute
+  '/contacto': typeof ContactoRoute
+  '/demostraciones': typeof DemostracionesRoute
+  '/fichas-de-producto': typeof FichasDeProductoRoute
+  '/fidelizacion': typeof FidelizacionRoute
+  '/menu-digital': typeof MenuDigitalRoute
+  '/micrositios': typeof MicrositiosRoute
+  '/nosotros': typeof NosotrosRoute
+  '/oficinas-y-comercios': typeof OficinasYComerciosRoute
+  '/planes': typeof PlanesRoute
+  '/preguntas-frecuentes': typeof PreguntasFrecuentesRoute
+  '/reforma-laboral': typeof ReformaLaboralRoute
+  '/resenas-nfc-qr': typeof ResenasNfcQrRoute
+  '/restaurantes': typeof RestaurantesRoute
+  '/smart-links': typeof SmartLinksRoute
+  '/soluciones': typeof SolucionesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/agenda'
+    | '/checador'
+    | '/constructoras'
+    | '/contacto'
+    | '/demostraciones'
+    | '/fichas-de-producto'
+    | '/fidelizacion'
+    | '/menu-digital'
+    | '/micrositios'
+    | '/nosotros'
+    | '/oficinas-y-comercios'
+    | '/planes'
+    | '/preguntas-frecuentes'
+    | '/reforma-laboral'
+    | '/resenas-nfc-qr'
+    | '/restaurantes'
+    | '/smart-links'
+    | '/soluciones'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/agenda'
+    | '/checador'
+    | '/constructoras'
+    | '/contacto'
+    | '/demostraciones'
+    | '/fichas-de-producto'
+    | '/fidelizacion'
+    | '/menu-digital'
+    | '/micrositios'
+    | '/nosotros'
+    | '/oficinas-y-comercios'
+    | '/planes'
+    | '/preguntas-frecuentes'
+    | '/reforma-laboral'
+    | '/resenas-nfc-qr'
+    | '/restaurantes'
+    | '/smart-links'
+    | '/soluciones'
+  id:
+    | '__root__'
+    | '/'
+    | '/agenda'
+    | '/checador'
+    | '/constructoras'
+    | '/contacto'
+    | '/demostraciones'
+    | '/fichas-de-producto'
+    | '/fidelizacion'
+    | '/menu-digital'
+    | '/micrositios'
+    | '/nosotros'
+    | '/oficinas-y-comercios'
+    | '/planes'
+    | '/preguntas-frecuentes'
+    | '/reforma-laboral'
+    | '/resenas-nfc-qr'
+    | '/restaurantes'
+    | '/smart-links'
+    | '/soluciones'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AgendaRoute: typeof AgendaRoute
+  ChecadorRoute: typeof ChecadorRoute
+  ConstructorasRoute: typeof ConstructorasRoute
+  ContactoRoute: typeof ContactoRoute
+  DemostracionesRoute: typeof DemostracionesRoute
+  FichasDeProductoRoute: typeof FichasDeProductoRoute
+  FidelizacionRoute: typeof FidelizacionRoute
+  MenuDigitalRoute: typeof MenuDigitalRoute
+  MicrositiosRoute: typeof MicrositiosRoute
+  NosotrosRoute: typeof NosotrosRoute
+  OficinasYComerciosRoute: typeof OficinasYComerciosRoute
+  PlanesRoute: typeof PlanesRoute
+  PreguntasFrecuentesRoute: typeof PreguntasFrecuentesRoute
+  ReformaLaboralRoute: typeof ReformaLaboralRoute
+  ResenasNfcQrRoute: typeof ResenasNfcQrRoute
+  RestaurantesRoute: typeof RestaurantesRoute
+  SmartLinksRoute: typeof SmartLinksRoute
+  SolucionesRoute: typeof SolucionesRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +286,155 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/agenda': {
+      id: '/agenda'
+      path: '/agenda'
+      fullPath: '/agenda'
+      preLoaderRoute: typeof AgendaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/checador': {
+      id: '/checador'
+      path: '/checador'
+      fullPath: '/checador'
+      preLoaderRoute: typeof ChecadorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/constructoras': {
+      id: '/constructoras'
+      path: '/constructoras'
+      fullPath: '/constructoras'
+      preLoaderRoute: typeof ConstructorasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contacto': {
+      id: '/contacto'
+      path: '/contacto'
+      fullPath: '/contacto'
+      preLoaderRoute: typeof ContactoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/demostraciones': {
+      id: '/demostraciones'
+      path: '/demostraciones'
+      fullPath: '/demostraciones'
+      preLoaderRoute: typeof DemostracionesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fichas-de-producto': {
+      id: '/fichas-de-producto'
+      path: '/fichas-de-producto'
+      fullPath: '/fichas-de-producto'
+      preLoaderRoute: typeof FichasDeProductoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fidelizacion': {
+      id: '/fidelizacion'
+      path: '/fidelizacion'
+      fullPath: '/fidelizacion'
+      preLoaderRoute: typeof FidelizacionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/menu-digital': {
+      id: '/menu-digital'
+      path: '/menu-digital'
+      fullPath: '/menu-digital'
+      preLoaderRoute: typeof MenuDigitalRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/micrositios': {
+      id: '/micrositios'
+      path: '/micrositios'
+      fullPath: '/micrositios'
+      preLoaderRoute: typeof MicrositiosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nosotros': {
+      id: '/nosotros'
+      path: '/nosotros'
+      fullPath: '/nosotros'
+      preLoaderRoute: typeof NosotrosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/oficinas-y-comercios': {
+      id: '/oficinas-y-comercios'
+      path: '/oficinas-y-comercios'
+      fullPath: '/oficinas-y-comercios'
+      preLoaderRoute: typeof OficinasYComerciosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/planes': {
+      id: '/planes'
+      path: '/planes'
+      fullPath: '/planes'
+      preLoaderRoute: typeof PlanesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/preguntas-frecuentes': {
+      id: '/preguntas-frecuentes'
+      path: '/preguntas-frecuentes'
+      fullPath: '/preguntas-frecuentes'
+      preLoaderRoute: typeof PreguntasFrecuentesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reforma-laboral': {
+      id: '/reforma-laboral'
+      path: '/reforma-laboral'
+      fullPath: '/reforma-laboral'
+      preLoaderRoute: typeof ReformaLaboralRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/resenas-nfc-qr': {
+      id: '/resenas-nfc-qr'
+      path: '/resenas-nfc-qr'
+      fullPath: '/resenas-nfc-qr'
+      preLoaderRoute: typeof ResenasNfcQrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/restaurantes': {
+      id: '/restaurantes'
+      path: '/restaurantes'
+      fullPath: '/restaurantes'
+      preLoaderRoute: typeof RestaurantesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/smart-links': {
+      id: '/smart-links'
+      path: '/smart-links'
+      fullPath: '/smart-links'
+      preLoaderRoute: typeof SmartLinksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/soluciones': {
+      id: '/soluciones'
+      path: '/soluciones'
+      fullPath: '/soluciones'
+      preLoaderRoute: typeof SolucionesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AgendaRoute: AgendaRoute,
+  ChecadorRoute: ChecadorRoute,
+  ConstructorasRoute: ConstructorasRoute,
+  ContactoRoute: ContactoRoute,
+  DemostracionesRoute: DemostracionesRoute,
+  FichasDeProductoRoute: FichasDeProductoRoute,
+  FidelizacionRoute: FidelizacionRoute,
+  MenuDigitalRoute: MenuDigitalRoute,
+  MicrositiosRoute: MicrositiosRoute,
+  NosotrosRoute: NosotrosRoute,
+  OficinasYComerciosRoute: OficinasYComerciosRoute,
+  PlanesRoute: PlanesRoute,
+  PreguntasFrecuentesRoute: PreguntasFrecuentesRoute,
+  ReformaLaboralRoute: ReformaLaboralRoute,
+  ResenasNfcQrRoute: ResenasNfcQrRoute,
+  RestaurantesRoute: RestaurantesRoute,
+  SmartLinksRoute: SmartLinksRoute,
+  SolucionesRoute: SolucionesRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
